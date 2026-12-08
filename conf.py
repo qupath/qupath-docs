@@ -103,7 +103,7 @@ html_logo = 'docs/images/qupath_128.png'
 html_favicon = 'docs/images/qupath.ico'
 
 # Variables for current QuPath version
-release = '0.7.0'
+release = '0.7.1'
 version = '0.7'
 java_version = '25'
 
